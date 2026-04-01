@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "GitHub Daily",
+    "slug": "github-daily-push",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "githubdaily",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/icon.png",
+      "backgroundColor": "#0d1117"
+    },
+    "ios": {
+      "bundleIdentifier": "com.yourname.githubdaily",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.yourname.githubdaily",
+      "adaptiveIcon": {
+        "backgroundColor": "#0d1117"
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#0d1117",
+          "sounds": [],
+          "androidMode": "default",
+          "androidCollapsedTitle": "GitHub 热门更新"
+        }
+      ]
+    ]
+  }
+}
